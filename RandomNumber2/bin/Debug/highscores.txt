@@ -1,0 +1,5 @@
+Millan,7
+Per,4
+Gösta,9
+Anna,7
+Stina,6

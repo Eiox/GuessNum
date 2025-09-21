@@ -1,0 +1,7 @@
+C:\Users\ericn\OneDrive\Skrivbord\2024 skolaarbete\.Net 2024\uppgift 2 random number 2\RandomNumber2\obj\Debug\RandomNumber2.csproj.AssemblyReference.cache
+C:\Users\ericn\OneDrive\Skrivbord\2024 skolaarbete\.Net 2024\uppgift 2 random number 2\RandomNumber2\obj\Debug\RandomNumber2.csproj.CoreCompileInputs.cache
+C:\Users\ericn\OneDrive\Skrivbord\2024 skolaarbete\.Net 2024\uppgift 2 random number 2\RandomNumber2\bin\Debug\RandomNumber2.exe.config
+C:\Users\ericn\OneDrive\Skrivbord\2024 skolaarbete\.Net 2024\uppgift 2 random number 2\RandomNumber2\bin\Debug\RandomNumber2.exe
+C:\Users\ericn\OneDrive\Skrivbord\2024 skolaarbete\.Net 2024\uppgift 2 random number 2\RandomNumber2\bin\Debug\RandomNumber2.pdb
+C:\Users\ericn\OneDrive\Skrivbord\2024 skolaarbete\.Net 2024\uppgift 2 random number 2\RandomNumber2\obj\Debug\RandomNumber2.exe
+C:\Users\ericn\OneDrive\Skrivbord\2024 skolaarbete\.Net 2024\uppgift 2 random number 2\RandomNumber2\obj\Debug\RandomNumber2.pdb
